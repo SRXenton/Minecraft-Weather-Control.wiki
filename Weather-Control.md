@@ -11,6 +11,7 @@ This datapack is also available on [Curseforge](https://www.curseforge.com/minec
 
 # Video - Tutorial
 [German manual on YouTube](https://youtu.be/gCr6tE1-Xog)
+
 [English manual on YouTube](https://www.youtube.com/watch?v=aAZFINrGljc)
 
 
