@@ -10,7 +10,9 @@ Branch:
 This datapack is also available on [Curseforge](https://www.curseforge.com/minecraft/data-packs/weather-control)
 
 # Video - Tutorial
-[German Manual on YouTube](https://youtu.be/gCr6tE1-Xog)
+[German manual on YouTube](https://youtu.be/gCr6tE1-Xog)
+[English manual on YouTube](https://www.youtube.com/watch?v=aAZFINrGljc)
+
 
 # How does it works
 This datapack replace the control from Minecraft weather cycle and switch off the gamerule advanced_weather. 
