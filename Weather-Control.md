@@ -42,16 +42,16 @@ Additional it is possible to set here the values
 
 ## Commands
 Commands for settings over chat:<br>
-Replace <values> with integer (Number without dots!!!)
+Replace (values) with integer (Number without dots!!!)
 The time values are realtime minutes, it will be calculated to ingame ticks.
 
 Ingame Hours for the weather is clear, between min and max.
-/scoreboard players set _hoursClearMin WeatherCycle <value>
-/scoreboard players set _hoursClearMax WeatherCycle <value>
+/scoreboard players set _hoursClearMin WeatherCycle (value)
+/scoreboard players set _hoursClearMax WeatherCycle (value)
 
 Ingame Hours for the weather is raining, between min and max
-/scoreboard players set _hoursRainMin WeatherCycle <value>
-/scoreboard players set _hoursRainMax WeatherCycle <value>
+/scoreboard players set _hoursRainMin WeatherCycle (value)
+/scoreboard players set _hoursRainMax WeatherCycle (value)
 
 ### Explanation:
 _hoursClearMin -> Minimum real time in ingame hours
