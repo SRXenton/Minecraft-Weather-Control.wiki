@@ -26,9 +26,11 @@ Install Path:
 * Minecraft Server -> (World) -> datapacks
 
 Check in Minecraft is datapack installed: /datapack list
+
 This command show a list of all installed datapacks. The list must include in green brackets [file/Weather-Control (world)]. If this not the case, check the installation path. The brackets are red, than you have enable the datapack.
 
 To active run this command: /function weather-control:w_c__init_weather
+
 With this command, will set all scoreboard values and the datapack starts to work
 
 
