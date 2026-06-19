@@ -40,13 +40,13 @@ To open the settingswindow: /function weather-control:w_c___settings
 You can see here the minimum and maximum values in real time minutes for the duration wether is clear and raining.
 Additional it is possible to set here the values
 
-Settingswindow
+Settingswindow:<br>
 <img width="690" height="579" alt="Settings Window" src="https://github.com/user-attachments/assets/e06a3e34-6c6d-4075-bf32-4719d466ceca" />
 
 You can change the timings, over the buttons. When you press one of the buttons, then open another windows with an input field.
 You can here enter the new timing, all requierements are visble in this windows
 
-Example:
+Example:<br>
 <img width="449" height="503" alt="image" src="https://github.com/user-attachments/assets/b1b98d47-9048-4d94-a79f-af8e5b799da0" />
 
 
