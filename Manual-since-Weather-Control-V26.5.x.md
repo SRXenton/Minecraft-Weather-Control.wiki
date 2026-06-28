@@ -3,7 +3,7 @@ With this Minecraft datapack, you can remove the weather state thunder, further 
 This Datapack is made for Minecraft Java and you can find for the different versions in the branches
 
 Branch:
-* W_C-V26.5.0: Datapack version V26.5.0 for Minecraft V 1.21.11, 26.1.x, 26.2.x
+* W_C-V26.5.1: Datapack version V26.5.1 for Minecraft V 1.21.11, 26.1.x, 26.2.x
 
 This datapack is also available on [Curseforge](https://www.curseforge.com/minecraft/data-packs/weather-control)
 
