@@ -3,7 +3,7 @@ With this Minecraft datapack, you can remove the weather state thunder, further 
 This Datapack is made for Minecraft Java and you can find for the different versions in the releases
 
 
-This datapack is also available on [Curseforge](https://www.curseforge.com/minecraft/data-packs/weather-control)
+This datapack is also available on [Curseforge](https://www.curseforge.com/minecraft/data-packs/weather-control) and [Modrinth](https://modrinth.com/datapack/weather-control-by-xenton_de)
 
 # Video - Tutorial
 [English manual on YouTube](https://www.youtube.com/watch?v=aAZFINrGljc)
